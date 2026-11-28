@@ -1,0 +1,128 @@
+packages/pieces/community/adaptlypost/src/lib/common/output.ts
+  s_d25fecbdfdf6cf::t_db8db8df4d3953 1-89
+  s_d25fecbdfdf6cf::t_dfbb143a4acc85 90-92
+  s_d25fecbdfdf6cf::t_0b0da650bde069 93-133
+packages/pieces/community/adaptlypost/src/lib/actions/create-post.ts
+  s_d25fecbdfdf6cf::t_68e7374f870aaa 1-31
+  s_c0036e46773869::t_bb7ce9d0d52c77 32-34
+packages/pieces/community/adaptlypost/src/lib/actions/find-posts.ts
+  s_d25fecbdfdf6cf::t_43ec5535a7179d 1-91
+  s_d25fecbdfdf6cf::t_43e1565fa86474 92-94
+  s_d25fecbdfdf6cf::t_d6f236375ea547 95-104
+packages/pieces/community/adaptlypost/src/lib/triggers/post-failed.ts
+  s_d25fecbdfdf6cf::t_5fd1f10281a22f 1-12
+  s_d25fecbdfdf6cf::t_9244262d9f77f1 13
+packages/pieces/community/adaptlypost/src/lib/actions/check-post.ts
+  s_d25fecbdfdf6cf::t_2eeb1540a07992 1-31
+  s_c0036e46773869::t_6ae37ec0c9ef4b 32-33
+packages/pieces/community/adaptlypost/src/lib/actions/retry-failed-platforms.ts
+  s_d25fecbdfdf6cf::t_51a11fd29e1488 1-36
+  s_d25fecbdfdf6cf::t_8ee3866801f4c2 37-39
+  s_d25fecbdfdf6cf::t_3103bd9382aab4 40-41
+tsconfig.base.json
+  s_d25fecbdfdf6cf::t_ed660ab58f24ff 45-47
+packages/pieces/community/adaptlypost/src/lib/actions/unschedule-post.ts
+  s_d25fecbdfdf6cf::t_7cec850a61abc1 1-35
+  s_ca05c760d884fe::t_1ac7b1349a70ca 36-38
+packages/pieces/community/adaptlypost/src/lib/actions/get-post.ts
+  s_d25fecbdfdf6cf::t_3b728e8b892ca7 1-35
+  s_c0036e46773869::t_69fd03800e7798 36
+packages/pieces/community/adaptlypost/src/lib/common/post-event-trigger.ts
+  s_d25fecbdfdf6cf::t_47b30ae82b0acc 1-85
+  s_d25fecbdfdf6cf::t_182f53456b3bcf 86-88
+  s_d25fecbdfdf6cf::t_bfc3294fcd0345 89-95
+packages/pieces/community/adaptlypost/src/lib/actions/publish-draft.ts
+  s_d25fecbdfdf6cf::t_df5593deb26935 1-56
+  s_ca05c760d884fe::t_c585b6dc9ab85b 57-61
+packages/pieces/community/adaptlypost/src/lib/triggers/account-disconnected.ts
+  s_d25fecbdfdf6cf::t_596238f688faef 1-62
+  s_ca05c760d884fe::t_397a822702779b 63-74
+packages/pieces/community/adaptlypost/test/adaptlypost.test.ts
+  s_d25fecbdfdf6cf::t_78b60b2d576493 1-298
+  s_d25fecbdfdf6cf::t_b8733c273a11d2 299-301
+packages/pieces/community/adaptlypost/src/lib/auth.ts
+  s_d25fecbdfdf6cf::t_fcada9f8336825 1-34
+  s_ca05c760d884fe::t_4a835b7f1abca8 35-45
+packages/pieces/community/adaptlypost/src/lib/triggers/post-scheduled.ts
+  s_d25fecbdfdf6cf::t_2ff978da711cf2 1-12
+packages/pieces/community/adaptlypost/src/lib/common/props.ts
+  s_d25fecbdfdf6cf::t_52ca487dcdf3dc 1-242
+  s_d25fecbdfdf6cf::t_e7c0ab2f727a11 243-303
+packages/pieces/community/adaptlypost/src/lib/actions/find-linkedin-company-page.ts
+  s_d25fecbdfdf6cf::t_c62612fd8e973b 1-50
+  s_ca05c760d884fe::t_ab0b6397f17f97 51-54
+packages/pieces/community/adaptlypost/src/lib/triggers/post-published.ts
+  s_d25fecbdfdf6cf::t_be9a998ebe071b 1-12
+  s_d25fecbdfdf6cf::t_1eae07b3c12da2 13
+packages/pieces/community/adaptlypost/src/lib/actions/delete-post.ts
+  s_d25fecbdfdf6cf::t_4f65164a84929d 1-34
+  s_d25fecbdfdf6cf::t_4bd556dd3d1964 35-36
+packages/pieces/community/adaptlypost/src/lib/common/webhook.ts
+  s_d25fecbdfdf6cf::t_95a45428453f88 1-91
+  s_d25fecbdfdf6cf::t_d6eee8ffb48c77 92-124
+packages/pieces/community/adaptlypost/src/lib/actions/upload-file.ts
+  s_d25fecbdfdf6cf::t_bd0d45494f9c2c 1-71
+  s_d25fecbdfdf6cf::t_8aacbc2239d8cc 72-74
+  s_d25fecbdfdf6cf::t_1a6c7ecb583ea3 75-87
+packages/pieces/community/adaptlypost/src/index.ts
+  s_d25fecbdfdf6cf::t_36133d68654c3a 1-50
+  s_d25fecbdfdf6cf::t_b300b56aeb334b 51-53
+  s_d25fecbdfdf6cf::t_2234843a7829e8 54-56
+packages/pieces/community/adaptlypost/src/lib/common/types.ts
+  s_d25fecbdfdf6cf::t_f78d111e1fc0b8 1-91
+  s_ca05c760d884fe::t_b326cf670ffe0c 92-99
+packages/pieces/community/adaptlypost/src/lib/common/client.ts
+  s_d25fecbdfdf6cf::t_5de210a1cb1cc0 2-6,21-28,42,44-61,64,67-69,72-76,78-85
+  s_d25fecbdfdf6cf::t_353c0bc843c25e 1,7-20,29-41,43,62-63,65-66,70-71,77
+  s_d25fecbdfdf6cf::t_55e4a4813455cd 86-88
+  s_d25fecbdfdf6cf::t_711bbb96cd46fc 89-105
+packages/pieces/community/adaptlypost/src/lib/actions/list-social-accounts.ts
+  s_d25fecbdfdf6cf::t_46d9e925a43192 1-40
+  s_ca05c760d884fe::t_1ffab28bf31113 41-43
+bun.lock
+  s_d25fecbdfdf6cf::t_5916a6405260e3 307-320,11649-11650
+packages/pieces/community/adaptlypost/.eslintrc.json
+  s_d25fecbdfdf6cf::t_91aa5dd2134bc1 1-48
+packages/pieces/community/adaptlypost/package.json
+  s_d25fecbdfdf6cf::t_8b4118cf0ba602 1-21
+packages/pieces/community/adaptlypost/src/i18n/translation.json
+  s_d25fecbdfdf6cf::t_99c3d08988605d 1-550
+packages/pieces/community/adaptlypost/tsconfig.json
+  s_d25fecbdfdf6cf::t_4a96807617f916 1-19
+packages/pieces/community/adaptlypost/tsconfig.lib.json
+  s_d25fecbdfdf6cf::t_efcc966825f6b3 1-15
+packages/pieces/community/adaptlypost/vitest.config.ts
+  s_d25fecbdfdf6cf::t_3688d6ace12ea3 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a0fe551b702cef88f49af5e72a418bb42f84a82e",
+  "prompts": {},
+  "sessions": {
+    "s_c0036e46773869": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "50a683e5-f9a3-438d-823d-e76cf0869d79",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <taras.shinkarenko@gmail.com>"
+    },
+    "s_ca05c760d884fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9731e036-c3fa-42e2-9a56-5dbaa883b6c8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <taras.shinkarenko@gmail.com>"
+    },
+    "s_d25fecbdfdf6cf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb92e1bc-fe27-4f86-be19-bd8aad85f20c",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Taras Shynkarenko <taras.shinkarenko@gmail.com>"
+    }
+  }
+}
